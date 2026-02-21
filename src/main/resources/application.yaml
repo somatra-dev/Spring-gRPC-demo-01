@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: spring-gRPC-01
+  grpc:
+    server:
+      port: 9090
+
+server:
+  port: 7777
+
+grpc:
+  client:
+    host: localhost
+    port: ${spring.grpc.server.port}
+    deadlineMs: 3000
+    streamDeadlineMs: 15000

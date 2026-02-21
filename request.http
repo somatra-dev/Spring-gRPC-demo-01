@@ -1,0 +1,4 @@
+GET http://localhost:7777/api/grpc/hello?name=Alice
+
+###
+GET http://localhost:7777/api/grpc/stream-hello?name=Bob
